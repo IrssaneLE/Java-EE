@@ -1,0 +1,24 @@
+services:
+  worker1:
+    build: .
+    environment:
+      - SPRING_PROFILES_ACTIVE=worker
+  worker2:
+    build: .
+    environment:
+      - SPRING_PROFILES_ACTIVE=worker
+  worker3:
+    build: .
+    environment:
+      - SPRING_PROFILES_ACTIVE=worker
+  master:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - SPRING_PROFILES_ACTIVE=master
+      - MASTER_WORKERS=http://worker1:8080,http://worker2:8080,http://worker3:8080
+    depends_on:
+      - worker1
+      - worker2
+      - worker3

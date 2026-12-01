@@ -1,0 +1,15 @@
+com/example/philosophes/WorkerController.class
+com/example/philosophes/Evenement.class
+com/example/philosophes/Arete.class
+com/example/philosophes/Resultat.class
+com/example/philosophes/MasterController.class
+com/example/philosophes/Fourchettes.class
+com/example/philosophes/MasterClient.class
+com/example/philosophes/Worker.class
+com/example/philosophes/Application.class
+com/example/philosophes/GrapheRequete.class
+com/example/philosophes/Monitor.class
+com/example/philosophes/Master.class
+com/example/philosophes/Philosophe.class
+com/example/philosophes/Tache.class
+com/example/philosophes/Superviseur.class

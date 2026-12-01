@@ -1,0 +1,15 @@
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Application.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Arete.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Evenement.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Fourchettes.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/GrapheRequete.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Master.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/MasterClient.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/MasterController.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Monitor.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Philosophe.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Resultat.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Superviseur.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Tache.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/Worker.java
+/data/Cours/Ing2/S1/DevWebProjet/Java-EE/src/main/java/com/example/philosophes/WorkerController.java

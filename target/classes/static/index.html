@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tableau de bord des philosophes</title>
+  <style>
+    body { font-family: sans-serif; margin: 20px; }
+    table { border-collapse: collapse; }
+    td, th { border: 1px solid #999; padding: 6px 14px; }
+    .HUNGRY { background: #ffd9a0; }
+    .EATING { background: #a8e6b5; }
+    .DONE   { background: #d6e0f5; }
+    #anomalies { color: #b00020; font-weight: bold; margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <h1>Les philosophes</h1>
+  <table>
+    <thead><tr><th>Philosophe</th><th>État</th></tr></thead>
+    <tbody id="lignes"></tbody>
+  </table>
+  <p id="anomalies"></p>
+
+  <script>
+    var texte = { HUNGRY: "a faim", EATING: "mange", DONE: "pense" };
+
+    function maj() {
+      fetch("/etat").then(function (r) { return r.json(); }).then(function (etats) {
+        var corps = document.getElementById("lignes");
+        corps.innerHTML = "";
+        Object.keys(etats).forEach(function (id) {
+          var tr = document.createElement("tr");
+          tr.className = etats[id];
+          tr.innerHTML = "<td>P" + id + "</td><td>" + (texte[etats[id]] || etats[id]) + "</td>";
+          corps.appendChild(tr);
+        });
+      });
+      fetch("/anomalies").then(function (r) { return r.json(); }).then(function (liste) {
+        document.getElementById("anomalies").textContent =
+          liste.length > 0 ? liste.length + " anomalie(s) : " + liste[liste.length - 1] : "";
+      });
+    }
+
+    maj();
+    setInterval(maj, 1000);
+  </script>
+</body>
+</html>
