@@ -12,15 +12,20 @@ import org.springframework.web.bind.annotation.RestController;
 public class MasterController {
 
     private final MasterClient master;
+    private final EvenementsJob evenements;
 
-    public MasterController(@Value("${master.workers:http://localhost:8081,http://localhost:8082}")
-                            List<String> workers) {
+    public MasterController(
+            @Value("${workers.urls:http://localhost:8081,http://localhost:8082}") List<String> workers,
+            EvenementsJob evenements) {
         this.master = new MasterClient(workers);
+        this.evenements = evenements;
     }
 
     @PostMapping("/degres")
     public Map<Integer, Integer> degres(@RequestBody GrapheRequete requete) throws Exception {
         String jobId = UUID.randomUUID().toString();
-        return master.calculerDegres(jobId, requete.noeuds(), requete.aretes());
+        Map<Integer, Integer> resultat = master.calculerDegres(jobId, requete.noeuds(), requete.aretes());
+        evenements.publier(jobId, requete.noeuds().size());
+        return resultat;
     }
 }

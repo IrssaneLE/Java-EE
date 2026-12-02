@@ -1,4 +1,6 @@
 com/example/philosophes/FourchettesTest.class
 com/example/philosophes/MasterClientTest.class
 com/example/philosophes/MasterTest.class
+com/example/philosophes/GenerateurGraphe.class
 com/example/philosophes/WorkerTest.class
+com/example/philosophes/Benchmark.class
