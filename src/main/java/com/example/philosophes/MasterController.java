@@ -13,9 +13,8 @@ public class MasterController {
 
     private final MasterClient master;
 
-    public MasterController(@Value("${master.workers:http://localhost:8081,http://localhost:8082}")
-                            List<String> workers) {
-        this.master = new MasterClient(workers);
+    public MasterController(MasterClient master) {
+        this.master = master;
     }
 
     @PostMapping("/degres")
